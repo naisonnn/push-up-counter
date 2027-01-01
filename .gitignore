@@ -1,0 +1,8 @@
+# Exportierte Stände enthalten Namen und Zahlen und dürfen nie ins öffentliche Repo.
+liegestuetze-*.txt
+
+# Werkzeuge und lokale Einstellungen, gehören nicht zur App.
+.agents/
+.claude/
+.codex/
+.impeccable/

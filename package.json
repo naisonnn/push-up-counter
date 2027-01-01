@@ -1,0 +1,12 @@
+{
+  "name": "liegestuetz-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Liegestütz-Challenge zu zweit: offlinefähige PWA ohne Build-Schritt und ohne Server",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test \"tests/*.test.js\"",
+    "typecheck": "tsc --noEmit -p jsconfig.json"
+  }
+}
